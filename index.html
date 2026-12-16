@@ -34,6 +34,7 @@ summary{min-height:44px;padding:10px 0;font-weight:600;cursor:pointer}#deptmsg{m
 .main{background:var(--btn);border-color:var(--btn);color:#fff}
 :focus-visible{outline:3px solid #f2b632;outline-offset:2px}
 .row{display:flex;flex-wrap:wrap;gap:8px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.g3 button{padding:6px 4px;font-size:14px;text-align:center}.tools button{background:none;border-color:transparent;color:var(--soft);font-weight:400;text-decoration:underline;text-underline-offset:3px}
 .lib div{display:flex;gap:8px;margin-top:8px}.lib div button:first-child{flex:1;text-align:start}
 #checks{background:var(--panel);border-radius:6px;padding:14px 18px;margin-bottom:12px}
 #checks b{display:block}#checks ul{margin:4px 0 0;padding-left:20px}#checks li{color:var(--red)}
@@ -70,8 +71,8 @@ nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto
 <main>
 <form id="f" autocomplete="off">
 <div id="edwarn" hidden>결과를 직접 편집한 상태라, 여기서 바꾼 내용은 결과에 나타나지 않습니다. <button type="button" id="edreset2">작성 내용으로 다시 만들기</button></div>
-<fieldset><legend>주제</legend><div class="row w" id="presets"></div>
-<div class="row w"><button type="button" id="undo" disabled>되돌리기</button><button type="button" id="sample">예시로 채우기</button><button type="button" id="clear">내용 비우기</button></div></fieldset>
+<fieldset><legend>주제</legend><div class="g3 w" id="presets"></div>
+<div class="g3 tools w"><button type="button" id="undo" disabled>되돌리기</button><button type="button" id="sample">예시로 채우기</button><button type="button" id="clear">내용 비우기</button></div></fieldset>
 <fieldset><legend>기본 정보</legend>
 <label class="w">제목<input id="title"></label>
 <label>학교명<input id="school"></label>
